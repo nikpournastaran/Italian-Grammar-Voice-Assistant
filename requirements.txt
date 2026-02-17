@@ -1,0 +1,10 @@
+gradio
+openai-whisper
+transformers
+accelerate
+bitsandbytes
+langchain
+langchain-community
+gTTS
+torch
+jsonlines

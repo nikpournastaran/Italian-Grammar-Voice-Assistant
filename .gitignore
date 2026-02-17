@@ -1,0 +1,5 @@
+recorded_audio/
+__pycache__/
+*.mp3
+*.wav
+.env

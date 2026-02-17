@@ -1,0 +1,26 @@
+
+---------------------------------------------------------Domanda 1----------------------------------------------------------------------------------------------
+Individua il soggetto nella frase seguente: Mi piace il gelato al cioccolato.
+
+"Il soggetto è ""Mi piace"".
+
+---------------------------------------------------------Domanda 2----------------------------------------------------------------------------------------------
+Individua il soggetto nella frase seguente: Il gatto ha mangiato il topo.
+
+"Il gatto è il soggetto della frase."
+
+---------------------------------------------------------Domanda 3----------------------------------------------------------------------------------------------
+Individua il soggetto nella frase seguente: Ieri ha piovuto tutta la giornata.
+
+"Il soggetto è ""Ieri"".
+
+---------------------------------------------------------Domanda 4----------------------------------------------------------------------------------------------
+Individua il soggetto nella frase seguente: Anna si è fatta male cadendo dall'altalena.
+
+"Il soggetto è ""Anna"".
+
+---------------------------------------------------------Domanda 5----------------------------------------------------------------------------------------------
+Individua il soggetto nella frase seguente: Chi ti ha detto di aprire la porta?
+
+"Il soggetto è ""tu"" perché si riferisce alla persona che viene interrogata sulla questione.""
+

@@ -1,0 +1,11 @@
+Italian-Voice-Assistant/
+├── src/
+│   ├── app.py                # دستیار صوتی (Gradio + Whisper)
+│   └── evaluator.py          # اسکریپت امتیازدهی
+├── data/
+│   ├── input_test_1.txt      # فایل تست اول [cite: 1]
+│   ├── input_test_2.txt      # فایل تست دوم [cite: 40]
+│   └── minerva_qna.jsonl     # ورودی برای ارزیاب
+├── requirements.txt          # لیست کتابخانه‌ها
+├── .gitignore                # فایل‌های نادیده گرفته شده
+└── README.md                 # توضیحات کامل پروژه
